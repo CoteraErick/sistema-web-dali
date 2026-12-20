@@ -61,140 +61,82 @@
         </nav>
     </header>
 
-    <main class="contenido">
-        <h1>Sobre Nosotros</h1>
+    <main class="contenido nosotros">
 
-        <p> <strong>
-                Conoce más sobre la Tienda D'Ali
-                y nuestro proyecto web.
-            </strong></p>
+        <!-- 1. Presentación de la tienda con fotos del catálogo -->
+        <section class="tienda" aria-labelledby="titulo-tienda">
+            <p class="marca-tienda">Tienda D’Ali</p>
+            <h1 id="titulo-tienda">Sobre nosotros</h1>
+            <p>En nuestra tienda vendemos víveres, bebidas y artículos de limpieza e higiene para el día a día.</p>
 
-        <h2>¿Quiénes somos?</h2>
+            <div class="estante">
+                <figure>
+                    <img src="../imagen/productos/arroz.jpg" alt="Bolsa de arroz">
+                    <figcaption>Alimentos</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagen/productos/jugo.jpg" alt="Botella de jugo">
+                    <figcaption>Bebidas</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagen/productos/jabon.jpg" alt="Jabón de tocador">
+                    <figcaption>Higiene</figcaption>
+                </figure>
+            </div>
+        </section>
 
-        <p>La Tienda D'Ali es un establecimiento
-            comercial dedicado a la venta de víveres
-            y productos de consumo diario.</p>
+        <!-- 2. Situación actual y propuesta del primer parcial -->
+        <section aria-labelledby="titulo-trabajo">
+            <h2 id="titulo-trabajo">El trabajo en la tienda</h2>
+            <div class="proceso">
+                <article>
+                    <h3>¿Cómo llevamos el inventario?</h3>
+                    <p>Anotamos las ventas a mano y contamos los productos en los estantes. Si alguien pregunta cuánto arroz queda, tenemos que revisar las anotaciones y comprobar las existencias.</p>
+                </article>
+                <article>
+                    <h3>¿Qué propone el proyecto?</h3>
+                    <p>El prototipo reúne el catálogo, las cantidades disponibles y los reportes de ventas. Así, el personal puede buscar un producto por su código y consultar sus datos en un mismo sitio.</p>
+                </article>
+            </div>
 
-        <p>El negocio realiza actividades relacionadas
-            con la comercialización de productos,
-            el registro de ventas y el control
-            de las existencias disponibles.</p>
+            <details>
+                <summary>Dificultades del registro manual</summary>
+                <ul>
+                    <li>Registrar cada venta a mano toma tiempo.</li>
+                    <li>Los cambios en las existencias pueden quedar sin anotar.</li>
+                    <li>Los productos son más difíciles de encontrar cuando se mezclan las categorías.</li>
+                    <li>Para confirmar una cantidad hay que volver a contar las unidades.</li>
+                    <li>Consultar una venta anterior exige revisar varias anotaciones.</li>
+                </ul>
+            </details>
 
-        <p>
-            <strong>Nuestro proyecto:</strong>
-            Desarrollar un prototipo de sitio web
-            que permita representar de manera
-            organizada los procesos principales
-            de ventas e inventario.
-        </p>
+            <details>
+                <summary>Objetivos del proyecto</summary>
+                <ol>
+                    <li>Presentar la actividad de la tienda.</li>
+                    <li>Agrupar los productos del catálogo por categoría.</li>
+                    <li>Mostrar el inventario y destacar los productos con pocas unidades.</li>
+                    <li>Simular el registro de una venta mediante un formulario.</li>
+                    <li>Resumir las ventas en tablas con cantidades e ingresos.</li>
+                </ol>
+            </details>
+        </section>
 
-        <h2>Situación actual del negocio</h2>
+        <!-- 3. Perfiles previstos para el sistema -->
+        <section class="perfiles" aria-labelledby="titulo-perfiles">
+            <h2 id="titulo-perfiles">¿Quiénes usarían el sistema?</h2>
+            <dl>
+                <dt>Administrador</dt>
+                <dd>Supervisa las existencias, organiza los productos y revisa los ingresos.</dd>
+                <dt>Empleado</dt>
+                <dd>Consulta precios, registra las ventas y verifica cuántas unidades quedan.</dd>
+            </dl>
+            <p>Este prototipo académico usa datos de ejemplo. Los formularios no guardan operaciones reales.</p>
+        </section>
 
-        <p>
-            Actualmente, la Tienda D'Ali realiza
-            gran parte del registro de ventas
-            y del control de inventario de manera manual.
-        </p>
-
-        <p>
-            La disponibilidad de los productos
-            se comprueba mediante revisiones físicas,
-            lo que puede dificultar la organización
-            y actualización de la información.
-        </p>
-
-        <h2>Problemas identificados</h2>
-
-        <p>
-            Durante el levantamiento de requisitos
-            se identificaron las siguientes dificultades:
-        </p>
-
-        <ul>
-            <li>Registro manual de ventas.</li>
-            <li>Dificultad para controlar el inventario.</li>
-            <li>Desorganización de productos.</li>
-            <li>
-                Dificultad para conocer las cantidades
-                disponibles.
-            </li>
-            <li>
-                Pérdida de tiempo al buscar
-                información de productos.
-            </li>
-        </ul>
-
-        <h2>Propuesta de solución</h2>
-
-        <p>
-            Se propone elaborar un
-            <strong>prototipo de sitio web</strong>
-            para representar las principales
-            funciones de un sistema de ventas
-            e inventario.
-        </p>
-
-        <p>
-            El sitio web incluirá páginas para
-            visualizar productos, consultar
-            existencias de ejemplo, presentar
-            formularios y mostrar reportes
-            de demostración.
-        </p>
-
-        <h2>Objetivos del proyecto</h2>
-
-        <ol>
-            <li>
-                Organizar visualmente la
-                información del negocio.
-            </li>
-
-            <li>
-                Presentar un catálogo de productos.
-            </li>
-
-            <li>
-                Representar el control de inventario.
-            </li>
-
-            <li>
-                Diseñar un formulario de ventas.
-            </li>
-
-            <li>
-                Mostrar reportes mediante tablas HTML.
-            </li>
-        </ol>
-
-        <h2>Usuarios del sistema propuesto</h2>
-
-        <p>
-            El sistema completo está pensado
-            principalmente para dos tipos
-            de usuarios:
-        </p>
-
-        <ul>
-            <li>
-                <strong>Administrador:</strong>
-                responsable de supervisar las
-                operaciones y administrar productos.
-            </li>
-
-            <li>
-                <strong>Empleado:</strong>
-                personal encargado de apoyar
-                las actividades de ventas
-                e inventario.
-            </li>
-        </ul>
-
-        <p>
-            <a href="../index.html">
-                Regresar a la página principal
-            </a>
-        </p>
+        <a class="volver" href="../index.html">
+            <span aria-hidden="true">←</span> Volver al inicio
+        </a>
     </main>
 </body>
 </html>
