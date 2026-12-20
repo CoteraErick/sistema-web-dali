@@ -65,3 +65,121 @@ img {
     margin: 0 auto;
     padding: 20px;
 }
+
+/* ENCABEZADO - MOBILE FIRST*/
+
+.encabezado {
+    background-color: var(--negro);
+    padding: 20px;
+    border-bottom: 4px solid var(--sombra);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* LOGOTIPO Y NOMBRE DE LA TIENDA */
+.identidad {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* IMAGEN DEL LOGOTIPO */
+.logo {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    border-radius: 50%;
+
+    background-color: var(--crema);
+    border: 3px solid var(--caqui);
+}
+
+/* NOMBRE DE LA TIENDA */
+
+.identidad .nombre-tienda {
+    font-weight: bold;
+    line-height: 1.3;
+    color: var(--crema);
+    font-size: 1.6rem;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+/*MENU DE NAVEGACION*/
+
+.navegacion {
+    width: 100%;
+}
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li {
+    flex: 0 0 calc(50% - 5px);
+}
+
+.menu a {
+    /* El icono y la etiqueta comparten la misma zona de clic. */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 48px;
+    height: 100%;
+    flex-wrap: wrap;
+    text-decoration: none;
+    text-align: center;
+    color: var(--crema);
+    font-weight: bold;
+    font-size: 1rem;
+    padding: 12px 8px;
+    border: 1px solid var(--sombra);
+    border-radius: 8px;
+    /* Transicion suave */
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+/* PSEUDOCLASES E INTERACCION */
+.menu a:hover {
+    background-color: var(--caqui);
+    color: var(--negro);
+}
+
+.menu a:focus-visible {
+    outline: 3px solid var(--crema);
+    outline-offset: 3px;
+}
+
+.menu a.activo {
+    background-color: var(--crema);
+    color: var(--cafe);
+    border-color: var(--crema);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* Los PNG originales son negros y tienen fondo transparente. */
+.icono-menu {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    flex-shrink: 0;
+    filter: brightness(0) invert(1);
+}
+
+/* En los botones claros recuperamos el color del archivo original. */
+.menu a:hover .icono-menu,
+.menu a.activo .icono-menu {
+    filter: none;
+}

@@ -6,233 +6,261 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Tienda D'Ali - Inicio</title>
+    <title>Tienda D'Ali - Reportes</title>
     <link rel="stylesheet" href="../styles/general.css">
     <link rel="stylesheet" href="../styles/reportes.css">
 
 </head>
 
 <body>
+    <header class="encabezado">
+        <div class="identidad">
+            <img src="../imagen/logo/logo1.png" alt="" class="logo">
+            <span class="nombre-tienda">Tienda D'Ali</span>
+        </div>
 
-    <h1>Reportes de Ventas - Tienda D'Ali</h1>
+        <!-- Los iconos acompañan al texto del enlace. -->
+        <nav class="navegacion" aria-label="Principal">
+            <ul class="menu">
+                <li>
+                    <a href="../index.html">
+                        <img class="icono-menu" src="../imagen/iconos/inicio.png" alt="">
+                        Inicio
+                    </a>
+                </li>
+                <li>
+                    <a href="nosotros.html">
+                        <img class="icono-menu" src="../imagen/iconos/nosotros.png" alt="">
+                        Nosotros
+                    </a>
+                </li>
+                <li>
+                    <a href="productos.html">
+                        <img class="icono-menu" src="../imagen/iconos/producto.png" alt="">
+                        Productos
+                    </a>
+                </li>
+                <li>
+                    <a href="inventario.html">
+                        <img class="icono-menu" src="../imagen/iconos/inventario.png" alt="">
+                        Inventario
+                    </a>
+                </li>
+                <li>
+                    <a href="ventas.html">
+                        <img class="icono-menu" src="../imagen/iconos/venta.png" alt="">
+                        Ventas
+                    </a>
+                </li>
+                <li>
+                    <a href="reportes.html" class="activo" aria-current="page">
+                        <img class="icono-menu" src="../imagen/iconos/reporte.png" alt="">
+                        Reportes
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
 
-    <p>
-        <strong>
-            Consulta de reportes de ventas
-            mediante tablas HTML.
-        </strong>
-    </p>
-    <img src="../imagen/logo1.png" alt="Logo del local">
+    <main class="contenido">
+        <h1>Reportes de Ventas - Tienda D'Ali</h1>
 
-    <hr>
+        <p>
+            <strong>
+                Consulta de reportes de ventas
+                mediante tablas HTML.
+            </strong>
+        </p>
 
-    <h2>Menu de navegacion</h2>
+        <h2>Información de los reportes</h2>
 
-    <ul>
-        <li><a href="../index.html">Inicio</a></li>
-        <li><a href="nosotros.html">Nosotros</a></li>
-        <li><a href="productos.html">Productos</a></li>
-        <li><a href="inventario.html">Inventario</a></li>
-        <li><a href="ventas.html">Ventas</a></li>
-        <li><a href="reportes.html">Reportes</a></li>
-    </ul>
+        <p>
+            Los reportes permiten organizar
+            información relacionada con las
+            ventas de un establecimiento.
+        </p>
 
-    <hr>
+        <h2>Resumen de ventas de demostración</h2>
 
-    <h2>Informacion de los reportes</h2>
+        <table border="1">
 
-    <p>
-        Los reportes permiten organizar
-        informacion relacionada con las
-        ventas de un establecimiento.
-    </p>
+            <caption>
+                Resumen general de ejemplo
+            </caption>
 
-    <h2>Resumen de ventas de demostracion</h2>
+            <tr>
+                <th>Indicador</th>
+                <th>Resultado</th>
+            </tr>
 
-    <table border="1">
+            <tr>
+                <td>Ventas registradas</td>
+                <td>3</td>
+            </tr>
 
-        <caption>
-            Resumen general de ejemplo
-        </caption>
+            <tr>
+                <td>Unidades vendidas</td>
+                <td>6</td>
+            </tr>
 
-        <tr>
-            <th>Indicador</th>
-            <th>Resultado</th>
-        </tr>
+            <tr>
+                <td>Ingresos totales</td>
+                <td>$5.80</td>
+            </tr>
 
-        <tr>
-            <td>Ventas registradas</td>
-            <td>3</td>
-        </tr>
+            <tr>
+                <td>Mes</td>
+                <td>Octubre 2026</td>
+            </tr>
 
-        <tr>
-            <td>Unidades vendidas</td>
-            <td>6</td>
-        </tr>
+        </table>
 
-        <tr>
-            <td>Ingresos totales</td>
-            <td>$5.80</td>
-        </tr>
+        <h2>Reporte detallado de ventas</h2>
 
-        <tr>
-            <td>Mes</td>
-            <td>Octubre 2026</td>
-        </tr>
+        <table border="1">
 
-    </table>
+            <caption>
+                Detalle de ventas de ejemplo
+            </caption>
 
-    <h2>Reporte detallado de ventas</h2>
+            <tr>
+                <th>Fecha</th>
+                <th>Producto</th>
+                <th>Cantidad</th>
+                <th>Precio unitario</th>
+                <th>Subtotal</th>
+            </tr>
 
+            <tr>
+                <td>20/10/2026</td>
+                <td>Arroz 1 kg</td>
+                <td>2</td>
+                <td>$1.25</td>
+                <td>$2.50</td>
+            </tr>
 
-    <table border="1">
+            <tr>
+                <td>21/10/2026</td>
+                <td>Agua 500 ml</td>
+                <td>3</td>
+                <td>$0.50</td>
+                <td>$1.50</td>
+            </tr>
 
-        <caption>
-            Detalle de ventas de ejemplo
-        </caption>
+            <tr>
+                <td>22/10/2026</td>
+                <td>Detergente 500 g</td>
+                <td>1</td>
+                <td>$1.80</td>
+                <td>$1.80</td>
+            </tr>
 
-        <tr>
-            <th>Fecha</th>
-            <th>Producto</th>
-            <th>Cantidad</th>
-            <th>Precio unitario</th>
-            <th>Subtotal</th>
-        </tr>
+            <tr>
+                <td colspan="4">
+                    <strong>Total de ventas</strong>
+                </td>
+                <td>
+                    <strong>$5.80</strong>
+                </td>
+            </tr>
 
-        <tr>
-            <td>20/10/2026</td>
-            <td>Arroz 1 kg</td>
-            <td>2</td>
-            <td>$1.25</td>
-            <td>$2.50</td>
-        </tr>
+        </table>
 
-        <tr>
-            <td>21/10/2026</td>
-            <td>Agua 500 ml</td>
-            <td>3</td>
-            <td>$0.50</td>
-            <td>$1.50</td>
-        </tr>
+        <h2>Reporte por categorías</h2>
 
-        <tr>
-            <td>22/10/2026</td>
-            <td>Detergente 500 g</td>
-            <td>1</td>
-            <td>$1.80</td>
-            <td>$1.80</td>
-        </tr>
+        <table border="1">
 
-        <tr>
-            <td colspan="4">
-                <strong>Total de ventas</strong>
-            </td>
-            <td>
-                <strong>$5.80</strong>
-            </td>
-        </tr>
+            <caption>
+                Ingresos por categoría
+            </caption>
 
-    </table>
+            <tr>
+                <th>Categoría</th>
+                <th>Unidades vendidas</th>
+                <th>Ingresos</th>
+            </tr>
 
+            <tr>
+                <td>Alimentos básicos</td>
+                <td>2</td>
+                <td>$2.50</td>
+            </tr>
 
-    <h2>Reporte por categorias</h2>
+            <tr>
+                <td>Bebidas</td>
+                <td>3</td>
+                <td>$1.50</td>
+            </tr>
 
-    <table border="1">
+            <tr>
+                <td>Limpieza e higiene</td>
+                <td>1</td>
+                <td>$1.80</td>
+            </tr>
 
-        <caption>
-            Ingresos por categoria
-        </caption>
+            <tr>
+                <td colspan="2">
+                    <strong>Total general</strong>
+                </td>
+                <td>
+                    <strong>$5.80</strong>
+                </td>
+            </tr>
 
-        <tr>
-            <th>Categoria</th>
-            <th>Unidades vendidas</th>
-            <th>Ingresos</th>
-        </tr>
+        </table>
 
-        <tr>
-            <td>Alimentos basicos</td>
-            <td>2</td>
-            <td>$2.50</td>
-        </tr>
+        <h2>Importancia de los reportes</h2>
 
-        <tr>
-            <td>Bebidas</td>
-            <td>3</td>
-            <td>$1.50</td>
-        </tr>
+        <p>
+            En un sistema completo, los reportes
+            permitirían al administrador consultar
+            información relacionada con las
+            operaciones del establecimiento.
+        </p>
 
-        <tr>
-            <td>Limpieza e higiene</td>
-            <td>1</td>
-            <td>$1.80</td>
-        </tr>
+        <h3>Beneficios esperados</h3>
 
-        <tr>
-            <td colspan="2">
-                <strong>Total general</strong>
-            </td>
-            <td>
-                <strong>$5.80</strong>
-            </td>
-        </tr>
+        <ol>
+            <li>
+                Consultar las ventas realizadas.
+            </li>
 
-    </table>
+            <li>
+                Identificar los productos vendidos.
+            </li>
 
+            <li>
+                Conocer los ingresos del negocio.
+            </li>
 
-    <h2>Importancia de los reportes</h2>
+            <li>
+                Organizar las ventas por fechas.
+            </li>
 
-    <p>
-        En un sistema completo, los reportes
-        permitirian al administrador consultar
-        informacion relacionada con las
-        operaciones del establecimiento.
-    </p>
+            <li>
+                Facilitar la toma de decisiones.
+            </li>
+        </ol>
 
-    <h3>Beneficios esperados</h3>
+        <h2>Otras secciones</h2>
 
-    <ol>
-        <li>
-            Consultar las ventas realizadas.
-        </li>
+        <p>
+            <a href="ventas.html">
+                Ir al registro de ventas
+            </a>
+        </p>
 
-        <li>
-            Identificar los productos vendidos.
-        </li>
+        <p>
+            <a href="inventario.html">
+                Consultar inventario
+            </a>
+        </p>
 
-        <li>
-            Conocer los ingresos del negocio.
-        </li>
-
-        <li>
-            Organizar las ventas por fechas.
-        </li>
-
-        <li>
-            Facilitar la toma de decisiones.
-        </li>
-    </ol>
-
-
-    <h2>Otras secciones</h2>
-
-    <p>
-        <a href="ventas.html">
-            Ir al registro de ventas
-        </a>
-    </p>
-
-    <p>
-        <a href="inventario.html">
-            Consultar inventario
-        </a>
-    </p>
-
-    <p>
-        <a href="../index.html">
-            Regresar al inicio
-        </a>
-    </p>
-
+        <p>
+            <a href="../index.html">
+                Regresar al inicio
+            </a>
+        </p>
+    </main>
 </body>
-
 </html>

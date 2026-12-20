@@ -1,0 +1,98 @@
+/* Una tabla por categoría. Cada fila conserva foto, nombre, código, cantidad y precio. */
+.catalogo {
+    max-width: 850px;
+    padding: 20px 16px;
+}
+
+.catalogo h1 {
+    font-size: 1.5rem;
+    margin-bottom: 6px;
+}
+
+.categoria {
+    border-top: 1px solid var(--caqui);
+}
+
+.categoria summary {
+    cursor: pointer;
+    padding: 14px 0;
+    color: var(--cafe);
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.categoria summary:focus-visible,
+.enlaces-catalogo a:focus-visible {
+    outline: 3px solid var(--cafe);
+    outline-offset: 2px;
+}
+
+.categoria table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 12px;
+}
+
+.categoria th, .categoria td {
+    text-align: left;
+    padding: 10px 0;
+    vertical-align: middle;
+}
+
+.categoria thead th {
+    padding: 0 0 6px;
+    font-size: 0.875rem;
+    color: var(--cafe);
+}
+
+.categoria tbody tr {
+    border-top: 1px solid var(--caqui);
+}
+
+/* El precio mantiene su posición a la derecha de la foto y los datos. */
+.categoria td, .categoria thead th:last-child {
+    text-align: right;
+    white-space: nowrap;
+    padding-left: 6px;
+    font-variant-numeric: tabular-nums;
+    font-weight: bold;
+    color: var(--cafe);
+}
+
+.producto {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    line-height: 1.4;
+}
+
+.producto img {
+    width: 56px;
+    height: 56px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    border: 1px solid var(--caqui);
+    object-fit: contain;
+}
+
+.producto small {
+    display: block;
+    font-weight: normal;
+    color: var(--cafe);
+    margin-top: 3px;
+}
+
+.enlaces-catalogo {
+    border-top: 1px solid var(--caqui);
+    padding-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.enlaces-catalogo a {
+    color: var(--cafe);
+    padding: 10px 0;
+    font-weight: bold;
+}
