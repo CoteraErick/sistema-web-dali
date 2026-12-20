@@ -1,8 +1,16 @@
-
 <!DOCTYPE html>
+<html lang="es">
 <html>
+
 <head>
-    <title>Tienda D'Ali - Ventas</title>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tienda D'Ali - Inicio</title>
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/ventas.css">
+
 </head>
 
 <body>
@@ -15,7 +23,7 @@
             registrar las ventas del negocio.
         </strong>
     </p>
-    <img src="imagen/logo1.png" alt="Logo del local" >
+    <img src="imagen/logo1.png" alt="Logo del local">
 
     <hr>
 
@@ -32,7 +40,7 @@
 
     <hr>
 
-  
+
     <h2>Formulario de ventas</h2>
 
     <p>
@@ -50,11 +58,7 @@
                 Fecha de la venta:
             </label>
 
-            <input
-                type="date"
-                id="fecha"
-                name="fecha"
-                required>
+            <input type="date" id="fecha" name="fecha" required>
         </p>
 
         <p>
@@ -62,12 +66,7 @@
                 Empleado responsable:
             </label>
 
-            <input
-                type="text"
-                id="empleado"
-                name="empleado"
-                placeholder="Nombre del empleado"
-                required>
+            <input type="text" id="empleado" name="empleado" placeholder="Nombre del empleado" required>
         </p>
 
         <h3>Informacion del producto</h3>
@@ -77,9 +76,7 @@
                 Seleccione el producto:
             </label>
 
-            <select
-                id="producto"
-                name="producto">
+            <select id="producto" name="producto">
 
                 <option value="P001">
                     P001 - Arroz 1 kg
@@ -125,12 +122,7 @@
                 Cantidad vendida:
             </label>
 
-            <input
-                type="number"
-                id="cantidad"
-                name="cantidad"
-                min="1"
-                required>
+            <input type="number" id="cantidad" name="cantidad" min="1" required>
         </p>
 
         <p>
@@ -138,12 +130,7 @@
                 Precio unitario en USD:
             </label>
 
-            <input
-                type="text"
-                id="precio"
-                name="precio"
-                placeholder="Ejemplo: 1.25"
-                required>
+            <input type="text" id="precio" name="precio" placeholder="Ejemplo: 1.25" required>
         </p>
 
         <p>
@@ -151,15 +138,10 @@
                 Total de la venta en USD:
             </label>
 
-            <input
-                type="text"
-                id="total"
-                name="total"
-                placeholder="Calcular manualmente"
-                required>
+            <input type="text" id="total" name="total" placeholder="Calcular manualmente" required>
         </p>
 
-    
+
 
         <h3>Observaciones</h3>
 
@@ -168,11 +150,7 @@
                 Comentarios de la venta:
             </label>
 
-            <textarea
-                id="observaciones"
-                name="observaciones"
-                rows="4"
-                cols="40"></textarea>
+            <textarea id="observaciones" name="observaciones" rows="4" cols="40"></textarea>
         </p>
 
         <p>
@@ -183,7 +161,7 @@
 
     </form>
 
-    
+
     <h2>Ejemplo de registro de venta</h2>
 
     <p>
@@ -235,7 +213,7 @@
         <li>Total: $2.50</li>
     </ul>
 
-    
+
 
     <h2>Otras opciones</h2>
 
@@ -258,4 +236,5 @@
     </p>
 
 </body>
+
 </html>
