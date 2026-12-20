@@ -63,60 +63,82 @@
 
     </header>
 
-    <main class="contenido">
+    <main class="contenido inicio">
 
-        <h2>Bienvenidos a la Tienda D'Ali</h2>
+        <!-- 1. Bienvenida y acceso al catálogo -->
+        <section class="portada" aria-labelledby="bienvenida">
+            <div class="presentacion">
+                <h2 id="bienvenida">
+                    <span>Bienvenidos a</span>
+                    Tienda D’Ali
+                </h2>
 
-        <p>
-            La Tienda D'Ali es un establecimiento comercial
-            dedicado a la venta de viveres y productos
-            de consumo diario.
-        </p>
+                <!-- Las fotos son decorativas. El enlace lleva al catálogo. -->
+                <div class="muestra" aria-hidden="true">
+                    <img class="arroz" src="imagen/productos/arroz.jpg" alt="">
+                    <img class="jugo" src="imagen/productos/jugo.jpg" alt="">
+                </div>
+            </div>
 
-        <p>
-            Este sitio web es un prototipo academico
-            que representa las principales secciones
-            de un sistema de ventas e inventario.
-        </p>
+            <p>Consulta los precios y las existencias de víveres, bebidas y productos de limpieza.</p>
+            <a class="boton-catalogo" href="pages/productos.html">
+                Ver catálogo <span aria-hidden="true">→</span>
+            </a>
+        </section>
 
+        <!-- 2. Cada tarjeta es un enlace completo -->
+        <section aria-labelledby="accesos">
+            <h2 id="accesos">Accesos rápidos</h2>
+            <div class="accesos">
+                <a class="tarjeta" href="pages/productos.html">
+                    <img src="imagen/iconos/producto.png" alt="">
+                    <strong>Productos</strong>
+                    <span>Consultar precios</span>
+                </a>
 
-        <h2>Problematica identificada</h2>
+                <a class="tarjeta" href="pages/inventario.html">
+                    <img src="imagen/iconos/inventario.png" alt="">
+                    <strong>Inventario</strong>
+                    <span>Ver existencias</span>
+                </a>
 
-        <p>
-            Actualmente, el negocio realiza diferentes
-            actividades de registro de ventas y control
-            de inventario de manera manual.
-        </p>
+                <a class="tarjeta" href="pages/ventas.html">
+                    <img src="imagen/iconos/venta.png" alt="">
+                    <strong>Ventas</strong>
+                    <span>Simular una venta</span>
+                </a>
 
-        <p>
-            Esta situacion puede generar dificultades
-            para conocer las cantidades disponibles,
-            organizar los productos y consultar
-            la informacion de las ventas.
-        </p>
+                <a class="tarjeta" href="pages/reportes.html">
+                    <img src="imagen/iconos/reporte.png" alt="">
+                    <strong>Reportes</strong>
+                    <span>Revisar ingresos</span>
+                </a>
+            </div>
+        </section>
 
+        <!-- 3. Información del proyecto del primer parcial -->
+        <section class="proyecto" aria-labelledby="titulo-proyecto">
+            <h2 id="titulo-proyecto">Sobre el proyecto</h2>
+            <p>Este prototipo académico muestra cómo la tienda podría organizar sus ventas y su inventario. Los datos son de ejemplo.</p>
 
-        <h2>Objetivos del sitio web</h2>
+            <details>
+                <summary>¿Qué problema buscamos resolver?</summary>
+                <p>La tienda lleva sus registros a mano. Para saber cuánto queda de un producto o cuánto se vendió, el personal debe revisar las anotaciones y contar las existencias.</p>
+            </details>
 
-        <ol>
-            <li>Presentar informacion del negocio.</li>
-            <li>Mostrar los productos disponibles.</li>
-            <li>Representar el control de inventario.</li>
-            <li>Mostrar un formulario de ventas.</li>
-            <li>Presentar reportes de ejemplo.</li>
-        </ol>
+            <details>
+                <summary>Objetivos del sitio</summary>
+                <ol>
+                    <li>Presentar la Tienda D’Ali y su actividad.</li>
+                    <li>Organizar el catálogo por categorías.</li>
+                    <li>Mostrar las cantidades disponibles.</li>
+                    <li>Simular el registro de una venta.</li>
+                    <li>Resumir las ventas en reportes.</li>
+                </ol>
+            </details>
 
-        <h2>Secciones del sistema</h2>
-
-        <ul>
-            <li><strong>Productos:</strong>Consulta del catalogo de productos.</li>
-
-            <li><strong>Inventario:</strong>Visualizacion de existencias y formulario de registro de productos.</li>
-
-            <li><strong>Ventas:</strong>Formulario de demostracion para registrar informacion de una venta.</li>
-
-            <li><strong>Reportes:</strong>Visualizacion de datos de ejemplo organizados en tablas.</li>
-        </ul>
+            <a href="pages/nosotros.html">Conoce la tienda <span aria-hidden="true">→</span></a>
+        </section>
     </main>
 </body>
 
