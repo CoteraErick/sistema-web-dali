@@ -10,14 +10,6 @@ Prototipo académico de una tienda de víveres. Permite consultar nueve producto
 
 La Unidad 1 estableció la estructura HTML de las seis páginas. En la Unidad 2 se añadió una presentación adaptable con CSS, siguiendo el enfoque **Mobile First** en el mismo [repositorio de GitHub](https://github.com/CoteraErick/sistema-web-dali).
 
-## Cómo abrir el sitio
-
-1. Abre la carpeta del proyecto en Visual Studio Code.
-2. Abre [index.html](index.html) en tu navegador. También puedes usar la opción **Open with Live Server** si tienes instalada la extensión.
-3. Selecciona **Ver catálogo** o usa el menú para recorrer las seis páginas.
-
-El sitio funciona con HTML y CSS. Las imágenes, los iconos y las hojas de estilos se incluyen en el repositorio.
-
 ## Páginas y funciones
 
 | Página | Qué puedes hacer |
