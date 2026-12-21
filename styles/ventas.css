@@ -237,3 +237,29 @@
 .enlaces-venta a {
     padding: 10px 0;
 }
+
+/* Tablet.  */
+@media screen and (min-width: 768px) {
+    .ventas {
+        grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+        align-items: start;
+        padding: 28px 24px 40px;
+    }
+    .ventas > section:first-child {
+        grid-column: 1 / -1;
+    }
+
+    .ventas .ver-ejemplo {
+        width: fit-content;
+        padding: 12px 18px;
+    }
+
+    .formulario-venta fieldset {
+        padding: 16px 18px 20px;
+    }
+
+    .comprobante {
+        margin-top: 12px;
+        padding: 20px 16px;
+    }
+}

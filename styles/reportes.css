@@ -255,4 +255,32 @@
     font-weight: bold;
     text-underline-offset: 4px;
 }
+/* Tablet.  */
+@media screen and (min-width: 768px) {
+    .reportes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+        padding: 28px 24px 40px;
+        gap: 32px 24px;
+    }
+    .resumen-reporte,
+    .desglose,
+    .uso {
+        grid-column: 1 / -1;
+    }
+
+    .indicadores dt {
+        font-size: 1rem;
+    }
+
+    .indicadores dd {
+        font-size: 2rem;
+    }
+
+    .desglose th,
+    .desglose td {
+        padding-block: 14px;
+    }
+}
+
 

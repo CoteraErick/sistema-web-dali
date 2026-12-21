@@ -312,3 +312,50 @@ img {
 .pie-cierre span {
     font-size: 1.2rem;
 }
+/* Tablet_El menú aprovecha el ancho disponible y permite saltos si aumenta el texto. */
+@media screen and (min-width: 768px) {
+    .navegacion {
+        max-width: 1152px;
+    }
+
+    .menu {
+        gap: 8px;
+    }
+
+    .menu li {
+        flex: 1 1 auto;
+    }
+
+    .menu a {
+        gap: 6px;
+        padding: 10px 6px;
+        font-size: 0.9375rem;
+    }
+
+    .icono-menu {
+        width: 18px;
+        height: 18px;
+    }
+    .pie-interior {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+        gap: 18px 28px;
+        padding: 28px 24px 12px;
+    }
+
+    .pie-marca {
+        padding-bottom: 0;
+    }
+
+    .pie-nav {
+        border: 0;
+        padding: 0;
+    }
+
+    .pie-cierre {
+        grid-column: 1 / -1;
+        border-top: 1px solid var(--sombra);
+    }
+}
+

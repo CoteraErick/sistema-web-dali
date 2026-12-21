@@ -227,3 +227,60 @@
     flex-wrap: wrap;
     border-top: 1px solid var(--caqui);
 }
+
+/* Tablet. */
+@media screen and (min-width: 768px) {
+    .inventario {
+        padding: 28px 24px 40px;
+        gap: 32px;
+    }
+
+    .resumen dt {
+        font-size: 1rem;
+    }
+
+    .resumen dd {
+        font-size: 2.2rem;
+    }
+
+    .aviso {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .aviso span {
+        margin-top: 0;
+    }
+
+    .existencias {
+        font-size: 1rem;
+    }
+
+    .estado {
+        display: inline-block;
+        min-width: 7rem;
+        margin: 0 0 0 12px;
+        text-align: center;
+        font-size: 0.9rem;
+    }
+
+    .formulario-inventario {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        padding: 24px;
+    }
+    .formulario-inventario .campo:nth-of-type(3),
+    .formulario-inventario .campo:last-of-type {
+        grid-column: 1 / -1;
+    }
+
+    .formulario-inventario button {
+        grid-column: 1 / -1;
+        justify-self: start;
+        padding: 12px 24px;
+    }
+}
+

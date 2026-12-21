@@ -179,3 +179,53 @@
     outline: 3px solid var(--negro);
     outline-offset: 3px;
 }
+/* Tablet.*/
+@media screen and (min-width: 768px) {
+    .inicio {
+        padding: 28px 24px 40px;
+        gap: 32px;
+    }
+
+    .portada {
+        display: grid;
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+        column-gap: 20px;
+        padding: 0 28px 26px;
+    }
+
+    .portada::before {
+        grid-column: 1 / -1;
+        margin: 0 -28px 24px;
+    }
+    .presentacion {
+        display: contents;
+    }
+
+    .presentacion h2 {
+        max-width: none;
+        font-size: 3rem;
+        margin-bottom: 14px;
+    }
+
+    .muestra {
+        grid-column: 2;
+        grid-row: 2 / 5;
+        place-self: center;
+        width: 92%;
+        max-width: 264px;
+    }
+
+    .boton-catalogo {
+        justify-self: start;
+        gap: 30px;
+    }
+    .accesos {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .tarjeta {
+        padding: 18px 14px;
+    }
+}
+
