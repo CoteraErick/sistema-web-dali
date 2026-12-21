@@ -1,0 +1,239 @@
+.ventas {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 20px 16px 32px;
+    overflow-wrap: anywhere;
+}
+
+.ventas h1 {
+    font: bold 2rem/1.15 Georgia, serif;
+    margin-bottom: 10px;
+}
+
+.ventas a {
+    color: var(--cafe);
+    font-weight: bold;
+    text-underline-offset: 4px;
+}
+
+/* Flexbox alinea el ícono, el texto y la flecha. */
+.ventas .ver-ejemplo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    border-radius: 10px;
+    background-color: var(--negro);
+    color: var(--crema);
+    text-decoration: none;
+}
+
+.ver-ejemplo img {
+    flex-shrink: 0;
+    filter: invert(1);
+}
+
+.ver-ejemplo span {
+    margin-left: auto;
+}
+
+/* Separamos los grupos sin depender del ancho del dispositivo. */
+.formulario-venta {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+}
+
+.formulario-venta fieldset {
+    min-width: 0;
+    padding: 12px 14px 16px;
+    border: 1px solid var(--caqui);
+    border-radius: 12px;
+}
+
+.formulario-venta legend {
+    padding: 0 6px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: var(--cafe);
+}
+
+/* El combinador + añade margen entre grupos consecutivos. */
+.formulario-venta fieldset > div + div {
+    margin-top: 16px;
+}
+
+.campo label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.campo input, .campo select, .campo textarea {
+    display: block;
+    min-width: 0;
+    width: 100%;
+    min-height: 46px;
+    padding: 10px;
+    border: 1px solid var(--sombra);
+    border-radius: 8px;
+    font: inherit;
+    color: var(--negro);
+    background-color: var(--crema);
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+.campo input::placeholder {
+    color: var(--cafe);
+    opacity: 0.8;
+}
+
+.campo small {
+    display: block;
+    margin-top: 5px;
+    color: var(--cafe);
+    font-size: 0.875rem;
+}
+
+.campo a {
+    display: inline-block;
+    padding: 10px 0;
+    font-size: 0.9rem;
+}
+
+.campo input:focus, .campo select:focus, .campo textarea:focus,
+.ventas a:focus-visible, .ventas button:focus-visible {
+    outline: 3px solid var(--negro);
+    outline-offset: 2px;
+}
+
+/* Las ayudas de error aparecen después de interactuar con el campo. */
+.campo .error {
+    display: none;
+}
+
+.campo input:user-invalid ~ .error {
+    display: block;
+    font-weight: bold;
+}
+
+/* :has() identifica la opción elegida y muestra solo su precio.
+   Los precios son de ejemplo y se mantienen en el HTML. */
+.referencia span {
+    display: none;
+    padding: 8px 10px;
+    margin-top: 8px;
+    background-color: #C0B39955;
+    border-left: 3px solid var(--cafe);
+    font-weight: bold;
+}
+
+#producto:has(option[value="P001"]:checked) + .referencia .precio-P001,
+#producto:has(option[value="P002"]:checked) + .referencia .precio-P002,
+#producto:has(option[value="P003"]:checked) + .referencia .precio-P003,
+#producto:has(option[value="P004"]:checked) + .referencia .precio-P004,
+#producto:has(option[value="P005"]:checked) + .referencia .precio-P005,
+#producto:has(option[value="P006"]:checked) + .referencia .precio-P006,
+#producto:has(option[value="P007"]:checked) + .referencia .precio-P007,
+#producto:has(option[value="P008"]:checked) + .referencia .precio-P008,
+#producto:has(option[value="P009"]:checked) + .referencia .precio-P009 {
+    display: block;
+}
+
+/* Grid distribuye las dos cantidades, aunque sus etiquetas ocupen dos líneas. */
+.importes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.formulario-venta button {
+    border: 0;
+    border-radius: 9px;
+    background-color: var(--cafe);
+    color: var(--crema);
+    padding: 12px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.formulario-venta button:hover {
+    background-color: var(--negro);
+}
+
+/* El borde punteado y los importes alineados recuerdan un recibo. */
+.comprobante {
+    padding: 18px 14px;
+    border: 1px solid var(--caqui);
+    border-top: 5px solid var(--cafe);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px #52352314;
+    scroll-margin-top: 16px;
+}
+
+.comprobante:target {
+    outline: 2px solid var(--sombra);
+    outline-offset: 3px;
+}
+
+.cabecera-venta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.cabecera-venta h2 {
+    font-size: 1.25rem;
+    margin: 0;
+}
+
+.cabecera-venta time, .comprobante small, .comprobante p {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: normal;
+}
+
+.comprobante table {
+    width: 100%;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+}
+
+.comprobante th, .comprobante td {
+    text-align: left;
+    padding: 10px 0;
+    border-top: 1px dashed var(--sombra);
+}
+
+.comprobante tr > :last-child {
+    text-align: right;
+    padding-left: 8px;
+    white-space: nowrap;
+}
+
+.comprobante tfoot {
+    color: var(--cafe);
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.comprobante p {
+    margin: 6px 0 0;
+}
+
+.enlaces-venta {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.enlaces-venta a {
+    padding: 10px 0;
+}

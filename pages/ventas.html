@@ -62,204 +62,140 @@
         </nav>
     </header>
 
-    <main class="contenido">
-        <h1>Registro de Ventas - Tienda D'Ali</h1>
+    <main class="contenido ventas">
+        <section aria-labelledby="titulo-ventas">
+            <h1 id="titulo-ventas">Registro de ventas</h1>
+            <p>Practica con una venta de un solo producto. Los datos no se guardan ni modifican el inventario.</p>
+            <a class="ver-ejemplo" href="#ejemplo">
+                <img src="../imagen/iconos/venta.png" alt="" width="22" height="22">
+                Ver comprobante de ejemplo <span aria-hidden="true">↓</span>
+            </a>
+        </section>
 
-        <p>
-            <strong>
-                Prototipo de formulario para
-                registrar las ventas del negocio.
-            </strong>
-        </p>
+        <!-- Cada fieldset agrupa campos relacionados bajo una leyenda. -->
+        <form class="formulario-venta" aria-labelledby="titulo-ventas">
+            <fieldset>
+                <legend>Datos de la venta</legend>
+                <div class="campo">
+                    <label for="fecha">Fecha de venta</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+                <div class="campo">
+                    <label for="empleado">Empleado responsable</label>
+                    <input type="text" id="empleado" name="empleado"
+                           placeholder="Nombre del empleado" required>
+                </div>
+            </fieldset>
 
-        <h2>Formulario de ventas</h2>
+            <fieldset>
+                <legend>Producto e importe</legend>
+                <div class="campo">
+                    <label for="producto">Producto</label>
+                    <select id="producto" name="producto" required>
+                        <option value="">Elige un producto</option>
+                        <optgroup label="Alimentos básicos">
+                            <option value="P001">P001 · Arroz 1 lb</option>
+                            <option value="P002">P002 · Azúcar 1 lb</option>
+                            <option value="P003">P003 · Fideos 400 g</option>
+                        </optgroup>
+                        <optgroup label="Bebidas">
+                            <option value="P004">P004 · Agua 500 ml</option>
+                            <option value="P005">P005 · Jugo 1 litro</option>
+                            <option value="P006">P006 · Gaseosa 1 litro</option>
+                        </optgroup>
+                        <optgroup label="Limpieza e higiene">
+                            <option value="P007">P007 · Jabón de tocador</option>
+                            <option value="P008">P008 · Detergente 500 g</option>
+                            <option value="P009">P009 · Papel higiénico</option>
+                        </optgroup>
+                    </select>
 
-        <p>
-            El siguiente formulario representa
-            los datos necesarios para registrar
-            una venta en la Tienda D'Ali.
-        </p>
+                    <!-- El precio de referencia es una ayuda visual. No modifica el campo. -->
+                    <div class="referencia" aria-live="polite">
+                        <span class="precio-P001">Precio unitario de referencia $0.85</span>
+                        <span class="precio-P002">Precio unitario de referencia $1.00</span>
+                        <span class="precio-P003">Precio unitario de referencia $0.85</span>
+                        <span class="precio-P004">Precio unitario de referencia $0.50</span>
+                        <span class="precio-P005">Precio unitario de referencia $1.25</span>
+                        <span class="precio-P006">Precio unitario de referencia $1.25</span>
+                        <span class="precio-P007">Precio unitario de referencia $0.75</span>
+                        <span class="precio-P008">Precio unitario de referencia $1.80</span>
+                        <span class="precio-P009">Precio unitario de referencia $1.00</span>
+                    </div>
+                    <a href="productos.html">Consultar precios del catálogo</a>
+                </div>
 
-        <form>
+                <div class="importes">
+                    <div class="campo">
+                        <label for="cantidad">Cantidad</label>
+                        <input type="number" id="cantidad" name="cantidad"
+                               inputmode="numeric" min="1" step="1" placeholder="2" required>
+                        <small class="error">Usa un entero mayor que cero.</small>
+                    </div>
+                    <div class="campo">
+                        <label for="precio">Precio (USD)</label>
+                        <input type="number" id="precio" name="precio"
+                               inputmode="decimal" min="0.01" step="0.01" placeholder="0.85" required>
+                        <small class="error">Usa un precio positivo con hasta dos decimales.</small>
+                    </div>
+                </div>
 
-            <h3>Datos de la venta</h3>
+                <div class="campo">
+                    <label for="total">Total de la venta (USD)</label>
+                    <input type="number" id="total" name="total" min="0.01" step="0.01"
+                           inputmode="decimal" placeholder="1.70" aria-describedby="ayuda-total" required>
+                    <small id="ayuda-total">Multiplica la cantidad por el precio unitario y escribe el resultado.</small>
+                    <small class="error">Usa un total positivo con hasta dos decimales.</small>
+                </div>
+            </fieldset>
 
-            <p>
-                <label for="fecha">
-                    Fecha de la venta:
-                </label>
-
-                <input type="date" id="fecha" name="fecha" required>
-            </p>
-
-            <p>
-                <label for="empleado">
-                    Empleado responsable:
-                </label>
-
-                <input type="text" id="empleado" name="empleado" placeholder="Nombre del empleado" required>
-            </p>
-
-            <h3>Información del producto</h3>
-
-            <p>
-                <label for="producto">
-                    Seleccione el producto:
-                </label>
-
-                <select id="producto" name="producto">
-
-                    <option value="P001">
-                        P001 - Arroz 1 kg
-                    </option>
-
-                    <option value="P002">
-                        P002 - Azúcar 1 kg
-                    </option>
-
-                    <option value="P003">
-                        P003 - Fideos 400 g
-                    </option>
-
-                    <option value="P004">
-                        P004 - Agua 500 ml
-                    </option>
-
-                    <option value="P005">
-                        P005 - Jugo 1 litro
-                    </option>
-
-                    <option value="P006">
-                        P006 - Gaseosa 1 litro
-                    </option>
-
-                    <option value="P007">
-                        P007 - Jabón de tocador
-                    </option>
-
-                    <option value="P008">
-                        P008 - Detergente 500 g
-                    </option>
-
-                    <option value="P009">
-                        P009 - Papel higiénico
-                    </option>
-
-                </select>
-            </p>
-
-            <p>
-                <label for="cantidad">
-                    Cantidad vendida:
-                </label>
-
-                <input type="number" id="cantidad" name="cantidad" min="1" required>
-            </p>
-
-            <p>
-                <label for="precio">
-                    Precio unitario en USD:
-                </label>
-
-                <input type="text" id="precio" name="precio" placeholder="Ejemplo: 1.25" required>
-            </p>
-
-            <p>
-                <label for="total">
-                    Total de la venta en USD:
-                </label>
-
-                <input type="text" id="total" name="total" placeholder="Calcular manualmente" required>
-            </p>
-
-            <h3>Observaciones</h3>
-
-            <p>
-                <label for="observaciones">
-                    Comentarios de la venta:
-                </label>
-
-                <textarea id="observaciones" name="observaciones" rows="4" cols="40"></textarea>
-            </p>
-
-            <p>
-                <button type="reset">
-                    Limpiar formulario
-                </button>
-            </p>
-
+            <div class="campo">
+                <label for="observaciones">Observaciones (opcional)</label>
+                <textarea id="observaciones" name="observaciones" rows="3"></textarea>
+            </div>
+            <button type="reset">Limpiar formulario</button>
         </form>
 
-        <h2>Ejemplo de registro de venta</h2>
+        <!-- Ejemplo fijo e independiente de los datos que se escriban arriba. -->
+        <section id="ejemplo" class="comprobante" aria-labelledby="titulo-ejemplo">
+            <div class="cabecera-venta">
+                <img src="../imagen/iconos/venta.png" alt="" width="32" height="32">
+                <div>
+                    <h2 id="titulo-ejemplo">Venta de ejemplo</h2>
+                    <time datetime="2026-10-20">20 de octubre de 2026</time>
+                </div>
+            </div>
+            <table aria-labelledby="titulo-ejemplo">
+                <thead>
+                    <tr>
+                        <th scope="col">Producto</th>
+                        <th scope="col">Subtotal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">
+                            P001 · Arroz 1 lb
+                            <small>2 unidades × $0.85</small>
+                        </th>
+                        <td>$1.70</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row">Total (USD)</th>
+                        <td>$1.70</td>
+                    </tr>
+                </tfoot>
+            </table>
+            <p>Este ejemplo es fijo. No cambia al editar el formulario.</p>
+        </section>
 
-        <p>
-            Se presenta una venta ficticia
-            para demostrar cómo se organizaría
-            la información.
-        </p>
-
-        <table border="1">
-
-            <caption>
-                Venta de demostración
-            </caption>
-
-            <tr>
-                <th>Código</th>
-                <th>Producto</th>
-                <th>Cantidad</th>
-                <th>Precio unitario</th>
-                <th>Subtotal</th>
-            </tr>
-
-            <tr>
-                <td>P001</td>
-                <td>Arroz 1 kg</td>
-                <td>2</td>
-                <td>$1.25</td>
-                <td>$2.50</td>
-            </tr>
-
-            <tr>
-                <td colspan="4">
-                    <strong>Total de ejemplo</strong>
-                </td>
-                <td>
-                    <strong>$2.50</strong>
-                </td>
-            </tr>
-
-        </table>
-
-        <h3>Información del ejemplo</h3>
-
-        <ul>
-            <li>Fecha: 20/10/2026</li>
-            <li>Producto: Arroz 1 kg</li>
-            <li>Cantidad vendida: 2 unidades</li>
-            <li>Precio unitario: $1.25</li>
-            <li>Total: $2.50</li>
-        </ul>
-
-        <h2>Otras opciones</h2>
-
-        <p>
-            <a href="productos.html">
-                Consultar productos
-            </a>
-        </p>
-
-        <p>
-            <a href="reportes.html">
-                Consultar reportes de ejemplo
-            </a>
-        </p>
-
-        <p>
-            <a href="../index.html">
-                Regresar al inicio
-            </a>
-        </p>
+        <nav class="enlaces-venta" aria-label="Otras secciones">
+            <a href="reportes.html">Ver reportes</a>
+            <a href="../index.html">Volver al inicio</a>
+        </nav>
     </main>
 </body>
 </html>
+
