@@ -62,268 +62,207 @@
         </nav>
     </header>
 
-    <main class="contenido">
-        <h1>Control de Inventario - Tienda D'Ali</h1>
+    <main class="contenido inventario">
 
-        <p><strong>
-                Consulta de productos y cantidades
-                disponibles de demostración.
-            </strong></p>
+        <!-- 1. Resumen de los datos de ejemplo de la tabla. -->
+        <section aria-labelledby="titulo-inventario">
+            <h1 id="titulo-inventario">Inventario</h1>
+            <p>Existencias de ejemplo de la Tienda D’Ali.</p>
 
-        <h2>Inventario de productos</h2>
+            <dl class="resumen">
+                <div>
+                    <dt>Productos</dt>
+                    <dd>9</dd>
+                </div>
+                <div>
+                    <dt>Unidades</dt>
+                    <dd>203</dd>
+                </div>
+                <div>
+                    <dt>Stock bajo</dt>
+                    <dd>1</dd>
+                </div>
+            </dl>
 
-        <p>Esta sección representa la información
-            de existencias de la Tienda D'Ali.
-        </p>
-
-        <h2>Listado de existencias</h2>
-
-        <table border="1">
-
-            <caption>
-                Inventario de demostración
-            </caption>
-
-            <tr>
-                <th>Código</th>
-                <th>Producto</th>
-                <th>Categoría</th>
-                <th>Precio USD</th>
-                <th>Cantidad</th>
-                <th>Estado</th>
-            </tr>
-
-            <tr>
-                <td>P001</td>
-                <td>Arroz 1 kg</td>
-                <td>Alimentos básicos</td>
-                <td>$1.25</td>
-                <td>30</td>
-                <td>Disponible</td>
-            </tr>
-
-            <tr>
-                <td>P002</td>
-                <td>Azúcar 1 kg</td>
-                <td>Alimentos básicos</td>
-                <td>$1.10</td>
-                <td>25</td>
-                <td>Disponible</td>
-            </tr>
-
-            <tr>
-                <td>P003</td>
-                <td>Fideos 400 g</td>
-                <td>Alimentos básicos</td>
-                <td>$0.85</td>
-                <td>20</td>
-                <td>Disponible</td>
-            </tr>
-
-            <tr>
-                <td>P004</td>
-                <td>Agua 500 ml</td>
-                <td>Bebidas</td>
-                <td>$0.50</td>
-                <td>40</td>
-                <td>Disponible</td>
-            </tr>
-
-            <tr>
-                <td>P005</td>
-                <td>Jugo 1 litro</td>
-                <td>Bebidas</td>
-                <td>$1.50</td>
-                <td>15</td>
-                <td>Disponible</td>
-            </tr>
-
-            <tr>
-                <td>P006</td>
-                <td>Gaseosa 1 litro</td>
-                <td>Bebidas</td>
-                <td>$1.25</td>
-                <td>18</td>
-                <td>Disponible</td>
-            </tr>
-
-            <tr>
-                <td>P007</td>
-                <td>Jabón de tocador</td>
-                <td>Limpieza e higiene</td>
-                <td>$0.75</td>
-                <td>35</td>
-                <td>Disponible</td>
-            </tr>
-
-            <tr>
-                <td>P008</td>
-                <td>Detergente 500 g</td>
-                <td>Limpieza e higiene</td>
-                <td>$1.80</td>
-                <td>12</td>
-                <td>Disponible</td>
-            </tr>
-
-            <tr>
-                <td>P009</td>
-                <td>Papel higiénico</td>
-                <td>Limpieza e higiene</td>
-                <td>$1.00</td>
-                <td>8</td>
-                <td><mark>Stock bajo</mark></td>
-            </tr>
-        </table>
-
-
-
-         <h2>Control de existencias</h2>
-
-        <p>
-            Para este ejemplo se considera
-            que un producto tiene existencias
-            bajas cuando quedan 10 unidades o menos.
-        </p>
-
-        <h3>Estados del inventario</h3>
-
-        <ul>
-            <li>
-                <strong>Disponible:</strong>
-                Producto con más de 10 unidades.
-            </li>
-            <li>
-                <strong>Stock bajo:</strong>
-                Producto con 10 unidades o menos.
-            </li>
-        </ul>
-
-         <h2>Formulario de registro de productos</h2>
-
-        <p>
-            Complete los siguientes campos
-            para representar el registro
-            de un producto nuevo.
-        </p>
-
-        <form>
-
-             <p>
-                <label for="codigo">
-                    Código del producto:
-                </label>
-
-                <input
-                    type="text"
-                    id="codigo"
-                    name="codigo"
-                    placeholder="Ejemplo: P010"
-                    required>
-            </p>
-
-             <p>
-                <label for="nombre">
-                    Nombre del producto:
-                </label>
-
-                <input
-                    type="text"
-                    id="nombre"
-                    name="nombre"
-                    placeholder="Nombre del producto"
-                    required>
-            </p>
-
-             <p>
-                <label for="categoria">
-                    Categoría:
-                </label>
-
-                <select
-                    id="categoria"
-                    name="categoria">
-
-                    <option value="alimentos">
-                        Alimentos básicos
-                    </option>
-
-                    <option value="bebidas">
-                        Bebidas
-                    </option>
-
-                    <option value="limpieza">
-                        Limpieza e higiene
-                    </option>
-
-                </select>
-            </p>
-
-             <p>
-                <label for="precio">
-                    Precio del producto:
-                </label>
-
-                <input
-                    type="number"
-                    id="precio"
-                    name="precio"
-                    min="0"
-                    required>
-            </p>
-
-             <p>
-                <label for="cantidad">
-                    Cantidad disponible:
-                </label>
-
-                <input
-                    type="number"
-                    id="cantidad"
-                    name="cantidad"
-                    min="0"
-                    required>
-            </p>
-
-             <p>
-                <label for="observaciones">
-                    Observaciones:
-                </label>
-
-                <textarea
-                    id="observaciones"
-                    name="observaciones"
-                    rows="4"
-                    cols="40"></textarea>
-            </p>
-
-             <p>
-                <button type="reset">
-                    Limpiar formulario
-                </button>
-            </p>
-
-        </form>
-
-
-        <h2>Otras secciones</h2>
-
-        <p>
-            <a href="productos.html">
-                Consultar catálogo de productos
+            <a class="aviso" href="#P009">
+                <strong>Quedan 8 unidades de papel higiénico</strong>
+                <span>Ver en la tabla ↓</span>
             </a>
-        </p>
+            <a class="ir-registro" href="#registro">Ir al formulario de registro ↓</a>
+        </section>
 
-        <p>
-            <a href="ventas.html">
-                Ir al registro de ventas
-            </a>
-        </p>
+        <!-- 2. Tres columnas para conservar los seis datos sin ensanchar la pantalla. -->
+        <section aria-labelledby="titulo-tabla">
+            <h2 id="titulo-tabla">Existencias</h2>
+            <p id="criterio">El stock es bajo cuando quedan 10 unidades o menos.</p>
+            <table class="existencias" aria-describedby="criterio">
+                <caption>Precio por unidad en dólares y cantidad disponible</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Producto</th>
+                        <th scope="col">Precio</th>
+                        <th scope="col">Unidades</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr id="P001">
+                        <th scope="row">
+                            Arroz 1 lb
+                            <small>P001 · Alimentos básicos</small>
+                        </th>
+                        <td>$0.85</td>
+                        <td>
+                            30
+                            <span class="estado">Disponible</span>
+                        </td>
+                    </tr>
+                    <tr id="P002">
+                        <th scope="row">
+                            Azúcar 1 lb
+                            <small>P002 · Alimentos básicos</small>
+                        </th>
+                        <td>$1.00</td>
+                        <td>
+                            25
+                            <span class="estado">Disponible</span>
+                        </td>
+                    </tr>
+                    <tr id="P003">
+                        <th scope="row">
+                            Fideos 400 g
+                            <small>P003 · Alimentos básicos</small>
+                        </th>
+                        <td>$0.85</td>
+                        <td>
+                            20
+                            <span class="estado">Disponible</span>
+                        </td>
+                    </tr>
+                    <tr id="P004">
+                        <th scope="row">
+                            Agua 500 ml
+                            <small>P004 · Bebidas</small>
+                        </th>
+                        <td>$0.50</td>
+                        <td>
+                            40
+                            <span class="estado">Disponible</span>
+                        </td>
+                    </tr>
+                    <tr id="P005">
+                        <th scope="row">
+                            Jugo 1 litro
+                            <small>P005 · Bebidas</small>
+                        </th>
+                        <td>$1.25</td>
+                        <td>
+                            15
+                            <span class="estado">Disponible</span>
+                        </td>
+                    </tr>
+                    <tr id="P006">
+                        <th scope="row">
+                            Gaseosa 1 litro
+                            <small>P006 · Bebidas</small>
+                        </th>
+                        <td>$1.25</td>
+                        <td>
+                            18
+                            <span class="estado">Disponible</span>
+                        </td>
+                    </tr>
+                    <tr id="P007">
+                        <th scope="row">
+                            Jabón de tocador
+                            <small>P007 · Limpieza e higiene</small>
+                        </th>
+                        <td>$0.75</td>
+                        <td>
+                            35
+                            <span class="estado">Disponible</span>
+                        </td>
+                    </tr>
+                    <tr id="P008">
+                        <th scope="row">
+                            Detergente 500 g
+                            <small>P008 · Limpieza e higiene</small>
+                        </th>
+                        <td>$1.80</td>
+                        <td>
+                            12
+                            <span class="estado">Disponible</span>
+                        </td>
+                    </tr>
+                    <tr id="P009">
+                        <th scope="row">
+                            Papel higiénico
+                            <small>P009 · Limpieza e higiene</small>
+                        </th>
+                        <td>$1.00</td>
+                        <td>
+                            8
+                            <mark class="estado bajo">Stock bajo</mark>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
 
-        <p>
-            <a href="../index.html">
-                Regresar al inicio
-            </a>
-        </p>
+        <!-- 3. Solo se practica el ingreso de datos. No hay base de datos. -->
+        <section id="registro" aria-labelledby="titulo-registro">
+            <h2 id="titulo-registro">Registro de productos</h2>
+            <p>Practica con un producto nuevo. Los datos no se guardan ni cambian la tabla.</p>
+
+            <form class="formulario-inventario" aria-labelledby="titulo-registro">
+                <div class="campo">
+                    <label for="codigo">Código del producto</label>
+                    <input type="text" id="codigo" name="codigo" placeholder="P010"
+                           pattern="P[0-9]{3}" maxlength="4" aria-describedby="ayuda-codigo" required>
+                    <small id="ayuda-codigo">Escribe una P mayúscula y tres dígitos.</small>
+                </div>
+
+                <div class="campo">
+                    <label for="nombre">Nombre del producto</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Leche 1 litro" required>
+                </div>
+
+                <div class="campo">
+                    <label for="categoria">Categoría</label>
+                    <select id="categoria" name="categoria" required>
+                        <option value="">Elige una categoría</option>
+                        <option value="alimentos">Alimentos básicos</option>
+                        <option value="bebidas">Bebidas</option>
+                        <option value="limpieza">Limpieza e higiene</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="precio">Precio unitario (USD)</label>
+                    <input type="number" id="precio" name="precio" min="0" step="0.01"
+                           inputmode="decimal" placeholder="1.25" required>
+                </div>
+
+                <div class="campo">
+                    <label for="cantidad">Cantidad disponible</label>
+                    <input type="number" id="cantidad" name="cantidad" min="0" step="1"
+                           inputmode="numeric" placeholder="12" required>
+                </div>
+
+                <div class="campo">
+                    <label for="observaciones">Observaciones (opcional)</label>
+                    <textarea id="observaciones" name="observaciones" rows="3"></textarea>
+                </div>
+
+                <button type="reset">Limpiar formulario</button>
+            </form>
+        </section>
+
+        <nav class="enlaces-inventario" aria-label="Otras secciones">
+            <a href="productos.html">Ver catálogo</a>
+            <a href="ventas.html">Ir a ventas</a>
+            <a href="../index.html">Volver al inicio</a>
+        </nav>
     </main>
 </body>
 </html>
+
