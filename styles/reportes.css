@@ -1,0 +1,258 @@
+.reportes {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 20px 16px 32px;
+    overflow-wrap: anywhere;
+    font-variant-numeric: tabular-nums;
+}
+
+.reportes h1 {
+    font: bold 2rem/1.15 Georgia, serif;
+    margin-bottom: 6px;
+}
+
+.reportes h2 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+/* Grid distribuye el resumen y Flexbox sitúa las cifras arriba. */
+.indicadores {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 16px 0;
+    background-color: var(--negro);
+    color: var(--crema);
+    border-radius: 14px;
+}
+
+.indicadores div {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: end;
+    text-align: center;
+    padding: 0 4px;
+}
+
+.indicadores div + div {
+    border-left: 1px solid var(--sombra);
+}
+
+.indicadores dt {
+    font-size: 0.85rem;
+    margin-top: 4px;
+}
+
+.indicadores dd {
+    font: bold 1.55rem/1.25 Georgia, serif;
+}
+
+/* Dos opciones de un mismo grupo. El teclado también permite elegir. */
+.comparador {
+    min-width: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    border: 0;
+}
+
+.comparador legend {
+    margin-bottom: 8px;
+    color: var(--cafe);
+    font-size: 0.9rem;
+}
+
+/* Se oculta el círculo nativo sin retirar el control del orden del teclado. */
+.comparador input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+}
+
+.comparador label {
+    text-align: center;
+    background-color: var(--crema);
+    color: var(--cafe);
+    border: 1px solid var(--sombra);
+    border-radius: 9px;
+    font-weight: bold;
+    padding: 10px 4px;
+    cursor: pointer;
+}
+
+.comparador input:checked + label {
+    color: var(--crema);
+    background-color: var(--cafe);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.comparador input:focus-visible + label,
+.reportes summary:focus-visible,
+.reportes a:focus-visible {
+    outline: 3px solid var(--negro);
+    outline-offset: 3px;
+}
+
+/* El gráfico ocupa las dos columnas del selector. */
+.grafico {
+    grid-column: 1 / -1;
+    margin-top: 8px;
+}
+
+.grafico p {
+    font-size: 0.92rem;
+}
+
+.grafico ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.grafico li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 6px 8px;
+    margin-bottom: 18px;
+}
+
+.grafico strong {
+    color: var(--cafe);
+}
+
+/* Cada barra compara la categoría con el total de la medida elegida. */
+.alimentos {
+    --centavos: 170;
+    --unidades: 2;
+}
+
+.bebidas {
+    --centavos: 150;
+    --unidades: 3;
+}
+
+.limpieza {
+    --centavos: 180;
+    --unidades: 1;
+}
+
+.pista {
+    grid-column: 1 / -1;
+    height: 10px;
+    background-color: #C0B39977;
+    border-radius: 10px;
+}
+
+.pista::before {
+    content: "";
+    display: block;
+    height: 100%;
+    width: calc(100% * var(--centavos) / 500);
+    background-color: var(--cafe);
+    border-radius: inherit;
+}
+
+/* El combinador ~ alcanza el gráfico que sigue al radio seleccionado. */
+#por-unidades:checked ~ .grafico .pista::before {
+    width: calc(100% * var(--unidades) / 6);
+    background-color: var(--negro);
+}
+
+#por-ingresos:checked ~ .grafico .cantidad,
+#por-unidades:checked ~ .grafico .dinero {
+    display: none;
+}
+
+.grafico .lectura {
+    margin-bottom: 0;
+    padding: 10px 14px;
+    border-left: 4px solid var(--cafe);
+    background-color: #C0B39940;
+}
+
+/* La primera columna permite que el texto largo ocupe varias líneas. */
+.reportes table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+    line-height: 1.45;
+}
+
+.reportes caption {
+    text-align: left;
+    margin-bottom: 10px;
+    font-size: 0.875rem;
+}
+
+.reportes th, .reportes td {
+    padding: 12px 5px;
+    text-align: right;
+    border-bottom: 1px solid var(--caqui);
+}
+
+.reportes th:first-child {
+    width: 44%;
+    text-align: left;
+    padding-left: 8px;
+}
+
+.reportes thead {
+    font-size: 0.85rem;
+    background-color: var(--negro);
+    color: var(--crema);
+}
+
+.reportes tbody tr:nth-child(even) {
+    background-color: #C0B39933;
+}
+
+.reportes tbody tr:hover {
+    background-color: #C0B39966;
+}
+
+.detalle time, .detalle small {
+    display: block;
+    color: var(--cafe);
+    font-size: 0.83rem;
+    font-weight: normal;
+}
+
+.reportes tfoot {
+    background-color: var(--cafe);
+    color: var(--crema);
+    font-weight: bold;
+}
+
+.desglose summary {
+    font-weight: bold;
+    color: var(--cafe);
+    cursor: pointer;
+    padding: 12px 0;
+    border-top: 1px solid var(--caqui);
+}
+
+.uso p:last-child {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--cafe);
+}
+
+.enlaces-reporte {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+    border-top: 1px solid var(--caqui);
+}
+
+.enlaces-reporte a {
+    color: var(--cafe);
+    padding: 12px 0;
+    font-weight: bold;
+    text-underline-offset: 4px;
+}
+

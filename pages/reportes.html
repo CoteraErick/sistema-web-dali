@@ -62,205 +62,155 @@
         </nav>
     </header>
 
-    <main class="contenido">
-        <h1>Reportes de Ventas - Tienda D'Ali</h1>
+    <main class="contenido reportes">
+        <!-- 1. Los importes son ejemplos fijos del primer parcial. -->
+        <section class="resumen-reporte" aria-labelledby="titulo-reporte">
+            <h1 id="titulo-reporte">Reportes de ventas</h1>
+            <p><time datetime="2026-10">Octubre de 2026</time> · Datos de ejemplo</p>
+            <dl class="indicadores">
+                <div>
+                    <dt>Ventas</dt>
+                    <dd>3</dd>
+                </div>
+                <div>
+                    <dt>Unidades</dt>
+                    <dd>6</dd>
+                </div>
+                <div>
+                    <dt>Ingresos</dt>
+                    <dd>$5.00</dd>
+                </div>
+            </dl>
+        </section>
 
-        <p>
-            <strong>
-                Consulta de reportes de ventas
-                mediante tablas HTML.
-            </strong>
-        </p>
+        <!-- 2. Los dos controles cambian la medida de las barras sin JavaScript. -->
+        <section class="categorias" aria-labelledby="titulo-categorias">
+            <h2 id="titulo-categorias">Ventas por categoría</h2>
+            <fieldset class="comparador">
+                <legend>Comparar por</legend>
+                <input type="radio" id="por-ingresos" name="medida" checked>
+                <label for="por-ingresos">Ingresos</label>
+                <input type="radio" id="por-unidades" name="medida">
+                <label for="por-unidades">Unidades</label>
 
-        <h2>Información de los reportes</h2>
+                <div class="grafico">
+                    <p class="dinero">Participación en los $5.00 de ingresos</p>
+                    <p class="cantidad">Participación en las 6 unidades vendidas</p>
+                    <ul>
+                        <li class="alimentos">
+                            <span>Alimentos básicos</span>
+                            <strong class="dinero">$1.70</strong>
+                            <strong class="cantidad">2 unidades</strong>
+                            <span class="pista" aria-hidden="true"></span>
+                        </li>
+                        <li class="bebidas">
+                            <span>Bebidas</span>
+                            <strong class="dinero">$1.50</strong>
+                            <strong class="cantidad">3 unidades</strong>
+                            <span class="pista" aria-hidden="true"></span>
+                        </li>
+                        <li class="limpieza">
+                            <span>Limpieza e higiene</span>
+                            <strong class="dinero">$1.80</strong>
+                            <strong class="cantidad">1 unidad</strong>
+                            <span class="pista" aria-hidden="true"></span>
+                        </li>
+                    </ul>
+                    <p class="lectura dinero">Limpieza e higiene generó el mayor ingreso con una sola venta de detergente.</p>
+                    <p class="lectura cantidad">Las tres botellas de agua representan la mitad de las unidades vendidas.</p>
+                </div>
+            </fieldset>
+        </section>
 
-        <p>
-            Los reportes permiten organizar
-            información relacionada con las
-            ventas de un establecimiento.
-        </p>
+        <!-- 3. La fecha va debajo del producto para que la tabla quepa en el celular. -->
+        <section class="detalle" aria-labelledby="titulo-detalle">
+            <h2 id="titulo-detalle">Detalle de ventas</h2>
+            <table>
+                <caption>Del 20 al 22 de octubre de 2026 · USD</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Producto</th>
+                        <th scope="col">Cantidad</th>
+                        <th scope="col">Subtotal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Arroz 1 lb<time datetime="2026-10-20">20 oct.</time></th>
+                        <td>2<small>× $0.85</small></td>
+                        <td>$1.70</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Agua 500 ml<time datetime="2026-10-21">21 oct.</time></th>
+                        <td>3<small>× $0.50</small></td>
+                        <td>$1.50</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Detergente 500 g<time datetime="2026-10-22">22 oct.</time></th>
+                        <td>1<small>× $1.80</small></td>
+                        <td>$1.80</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row">Total</th>
+                        <td>6</td>
+                        <td>$5.00</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
 
-        <h2>Resumen de ventas de demostración</h2>
+        <!-- 4. La tabla permite consultar las dos medidas a la vez. -->
+        <details class="desglose">
+            <summary>Ver tabla por categorías</summary>
+            <table>
+                <caption>Unidades e ingresos por categoría</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Categoría</th>
+                        <th scope="col">Unidades</th>
+                        <th scope="col">Ingresos</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Alimentos básicos</th>
+                        <td>2</td>
+                        <td>$1.70</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Bebidas</th>
+                        <td>3</td>
+                        <td>$1.50</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Limpieza e higiene</th>
+                        <td>1</td>
+                        <td>$1.80</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row">Total</th>
+                        <td>6</td>
+                        <td>$5.00</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </details>
 
-        <table border="1">
+        <section class="uso" aria-labelledby="titulo-uso">
+            <h2 id="titulo-uso">¿Cómo usar el reporte?</h2>
+            <p>Para decidir qué reponer, compara las unidades vendidas con las existencias del inventario. Para revisar cuánto dinero ingresó, consulta los subtotales de cada fecha.</p>
+            <p>Este ejemplo es fijo. Completar el formulario de Ventas no modifica las cifras.</p>
+        </section>
 
-            <caption>
-                Resumen general de ejemplo
-            </caption>
-
-            <tr>
-                <th>Indicador</th>
-                <th>Resultado</th>
-            </tr>
-
-            <tr>
-                <td>Ventas registradas</td>
-                <td>3</td>
-            </tr>
-
-            <tr>
-                <td>Unidades vendidas</td>
-                <td>6</td>
-            </tr>
-
-            <tr>
-                <td>Ingresos totales</td>
-                <td>$5.80</td>
-            </tr>
-
-            <tr>
-                <td>Mes</td>
-                <td>Octubre 2026</td>
-            </tr>
-
-        </table>
-
-        <h2>Reporte detallado de ventas</h2>
-
-        <table border="1">
-
-            <caption>
-                Detalle de ventas de ejemplo
-            </caption>
-
-            <tr>
-                <th>Fecha</th>
-                <th>Producto</th>
-                <th>Cantidad</th>
-                <th>Precio unitario</th>
-                <th>Subtotal</th>
-            </tr>
-
-            <tr>
-                <td>20/10/2026</td>
-                <td>Arroz 1 kg</td>
-                <td>2</td>
-                <td>$1.25</td>
-                <td>$2.50</td>
-            </tr>
-
-            <tr>
-                <td>21/10/2026</td>
-                <td>Agua 500 ml</td>
-                <td>3</td>
-                <td>$0.50</td>
-                <td>$1.50</td>
-            </tr>
-
-            <tr>
-                <td>22/10/2026</td>
-                <td>Detergente 500 g</td>
-                <td>1</td>
-                <td>$1.80</td>
-                <td>$1.80</td>
-            </tr>
-
-            <tr>
-                <td colspan="4">
-                    <strong>Total de ventas</strong>
-                </td>
-                <td>
-                    <strong>$5.80</strong>
-                </td>
-            </tr>
-
-        </table>
-
-        <h2>Reporte por categorías</h2>
-
-        <table border="1">
-
-            <caption>
-                Ingresos por categoría
-            </caption>
-
-            <tr>
-                <th>Categoría</th>
-                <th>Unidades vendidas</th>
-                <th>Ingresos</th>
-            </tr>
-
-            <tr>
-                <td>Alimentos básicos</td>
-                <td>2</td>
-                <td>$2.50</td>
-            </tr>
-
-            <tr>
-                <td>Bebidas</td>
-                <td>3</td>
-                <td>$1.50</td>
-            </tr>
-
-            <tr>
-                <td>Limpieza e higiene</td>
-                <td>1</td>
-                <td>$1.80</td>
-            </tr>
-
-            <tr>
-                <td colspan="2">
-                    <strong>Total general</strong>
-                </td>
-                <td>
-                    <strong>$5.80</strong>
-                </td>
-            </tr>
-
-        </table>
-
-        <h2>Importancia de los reportes</h2>
-
-        <p>
-            En un sistema completo, los reportes
-            permitirían al administrador consultar
-            información relacionada con las
-            operaciones del establecimiento.
-        </p>
-
-        <h3>Beneficios esperados</h3>
-
-        <ol>
-            <li>
-                Consultar las ventas realizadas.
-            </li>
-
-            <li>
-                Identificar los productos vendidos.
-            </li>
-
-            <li>
-                Conocer los ingresos del negocio.
-            </li>
-
-            <li>
-                Organizar las ventas por fechas.
-            </li>
-
-            <li>
-                Facilitar la toma de decisiones.
-            </li>
-        </ol>
-
-        <h2>Otras secciones</h2>
-
-        <p>
-            <a href="ventas.html">
-                Ir al registro de ventas
-            </a>
-        </p>
-
-        <p>
-            <a href="inventario.html">
-                Consultar inventario
-            </a>
-        </p>
-
-        <p>
-            <a href="../index.html">
-                Regresar al inicio
-            </a>
-        </p>
+        <nav class="enlaces-reporte" aria-label="Otras secciones">
+            <a href="ventas.html">Ver ventas</a>
+            <a href="inventario.html">Inventario</a>
+            <a href="../index.html">Inicio</a>
+        </nav>
     </main>
 </body>
 </html>
