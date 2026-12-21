@@ -203,3 +203,44 @@
     }
 }
 
+/* Escritorio. */
+@media screen and (min-width: 1024px) {
+    .nosotros {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+        gap: 40px;
+        padding-block: 36px 48px;
+    }
+
+    .tienda {
+        column-gap: 40px;
+        padding-bottom: 32px;
+        border-bottom: 1px solid var(--caqui);
+        align-content: center;
+    }
+
+    .nosotros h1 {
+        font-size: 2.6rem;
+    }
+
+    .tienda p:last-of-type {
+        font-size: 1.125rem;
+        max-width: 52ch;
+    }
+
+    .estante img {
+        height: 124px;
+    }
+
+    .proceso {
+        padding-left: 28px;
+    }
+
+    .proceso article::before {
+        left: -35px;
+    }
+
+    .perfiles {
+        padding: 30px;
+    }
+}
+

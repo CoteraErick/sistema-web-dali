@@ -141,3 +141,57 @@
         font-size: 1.1rem;
     }
 }
+
+/* Escritorio.  */
+@media screen and (min-width: 1024px) {
+    .catalogo {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        max-width: 1100px;
+        gap: 14px 24px;
+        padding-block: 36px 48px;
+    }
+
+    .catalogo h1,
+    .catalogo > p {
+        margin-bottom: 10px;
+    }
+
+    .categoria {
+        grid-column: 1 / -1;
+        border: 1px solid var(--caqui);
+        border-radius: 12px;
+        padding-inline: 22px;
+    }
+
+    .categoria[open] {
+        border-color: var(--sombra);
+    }
+
+    .categoria summary:hover {
+        text-decoration: underline;
+        text-underline-offset: 4px;
+    }
+
+    .categoria table {
+        table-layout: fixed;
+    }
+
+    .categoria tbody tr:hover {
+        background-color: #C0B39933;
+    }
+
+    .producto {
+        gap: 24px;
+    }
+
+    .producto span {
+        font-size: 1.1rem;
+    }
+
+    .producto small {
+        font-size: 1rem;
+    }
+}
+

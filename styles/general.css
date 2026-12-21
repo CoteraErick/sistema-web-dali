@@ -359,3 +359,66 @@ img {
     }
 }
 
+/* Escritorio. */
+@media screen and (min-width: 1024px) {
+    .encabezado {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 16px 24px;
+        padding-block: 18px;
+        /* Alinea el encabezado con el contenido de 1200 px y sus márgenes internos. */
+        padding-inline: max(24px, (100% - 1152px) / 2);
+    }
+
+    .identidad {
+        gap: 12px;
+    }
+
+    .logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .identidad .nombre-tienda {
+        font-size: 1.4rem;
+    }
+
+    .navegacion {
+        flex: 1 1 650px;
+        min-width: 0;
+        max-width: 850px;
+    }
+
+    .menu a {
+        font-size: 1rem;
+    }
+    .pie-interior {
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+        row-gap: 14px;
+    }
+
+    .pie-nav {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .pie-nav > div {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .pie-nav h2 {
+        flex: 0 0 7rem;
+        margin: 0;
+    }
+
+    .pie-nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        column-gap: 24px;
+    }
+}
+
+

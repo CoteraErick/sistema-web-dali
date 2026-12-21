@@ -284,3 +284,53 @@
     }
 }
 
+/* Escritorio. */
+@media screen and (min-width: 1024px) {
+    .inventario {
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+        align-items: start;
+        gap: 32px;
+        padding-block: 36px 48px;
+    }
+
+    .inventario > section:first-child {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        column-gap: 24px;
+    }
+
+    .inventario h1,
+    .inventario > section:first-child p,
+    .resumen {
+        grid-column: 1 / -1;
+    }
+
+    .ir-registro {
+        margin-top: 9px;
+    }
+    .existencias th:first-child {
+        width: 44%;
+    }
+
+    .existencias thead th:nth-child(2) {
+        width: 16%;
+    }
+
+    .estado {
+        margin-left: 6px;
+        min-width: 6rem;
+    }
+
+    .formulario-inventario {
+        padding: 18px;
+        gap: 16px;
+    }
+
+    .formulario-inventario .campo {
+        min-width: 0;
+    }
+}
+
+
