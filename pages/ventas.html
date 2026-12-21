@@ -13,7 +13,7 @@
 </head>
 
 <body>
-    <header class="encabezado">
+    <header class="encabezado" id="arriba">
         <div class="identidad">
             <img src="../imagen/logo/logo1.png" alt="" class="logo">
             <span class="nombre-tienda">Tienda D'Ali</span>
@@ -190,12 +190,44 @@
             </table>
             <p>Este ejemplo es fijo. No cambia al editar el formulario.</p>
         </section>
-
-        <nav class="enlaces-venta" aria-label="Otras secciones">
-            <a href="reportes.html">Ver reportes</a>
-            <a href="../index.html">Volver al inicio</a>
-        </nav>
     </main>
+      <!-- Pie -->
+    <footer class="pie-sitio">
+        <div class="pie-interior">
+            <div class="pie-marca">
+                <img src="../imagen/logo/logo1.png" alt="" width="58" height="58">
+                <p>
+                    <strong>Tienda D’Ali</strong>
+                    Víveres y productos de uso diario
+                </p>
+            </div>
+
+            <nav class="pie-nav" aria-label="Pie de página">
+                <div>
+                    <h2>La tienda</h2>
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="nosotros.html">Nosotros</a></li>
+                        <li><a href="productos.html">Productos</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Gestión</h2>
+                    <ul>
+                        <li><a href="inventario.html">Inventario</a></li>
+                        <li><a href="ventas.html" aria-current="page">Ventas</a></li>
+                        <li><a href="reportes.html">Reportes</a></li>
+                    </ul>
+                </div>
+            </nav>
+
+            <div class="pie-cierre">
+                <small>Proyecto académico · 2026</small>
+                <a href="#arriba">Volver arriba <span aria-hidden="true">↑</span></a>
+            </div>
+        </div>
+    </footer>
+
 </body>
 </html>
 
